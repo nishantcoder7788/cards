@@ -1,0 +1,54 @@
+.container{
+    width: 100vw;
+    height: 100vh;
+    overflow: none;
+    background: #EEAECA;
+background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box {
+    border: 2px solid white;
+    background-color: rgb(243, 246, 246);
+    border-radius: 20px;
+    height:520px ;
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+
+    
+}
+.box img{
+    height: 57%;
+    
+    border-radius: 10px;
+    transition: all 2s 3s ease-in;
+
+}
+
+
+.box h2{
+    font-weight: bold;
+  
+    font-size: 1.5em;
+    
+   
+}
+.box p{
+    font-size: 1.2em;
+    
+}
+
+
+}
+   
